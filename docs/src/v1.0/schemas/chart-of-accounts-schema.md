@@ -7,7 +7,7 @@ Collection Name: `chart_of_accounts`
 | `_id` | ObjectID | Unique identifier for the account. |
 | `parent_id` | ObjectID | Reference to `chart_of_accounts._id` for parent-child account grouping. |
 | `ancestors` | ObjectID[] | Ordered list of ancestor chart_of_accounts._id references from root down to parent (empty array [] for root accounts). |
-| `code` | String | Unique account code (for example, `11100` for Cash or `5100` for Rent Expense). |
+| `code` | Integer | Unique account code, stored as a whole number without dots or other separators (for example, `10101` for Cash or `50123` for Rent Expense). |
 | `name` | String | Unique Name of the account (for example, `Cash on Hand` or `Sales Revenue`). |
 | `account_role` | String | Optional classification field that defines an account's role without hardcoding account codes, names, or IDs in application code. |
 | `subledger` | String | Optional classification field that identifies the type of subsidiary ledger associated with an account, such as customer, supplier, inventory, or fixed asset. |
